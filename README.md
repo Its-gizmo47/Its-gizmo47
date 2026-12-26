@@ -49,9 +49,6 @@ Backend engineer with 3+ years of development experience, including 2.5+ years i
 #### Epic Rider · Ride platform
 - Manage the Node.js, Express, and MongoDB backend and build the Flutter rider and driver apps
 
-#### AutoData · Laravel 7 web application
-- Build new features and REST APIs while keeping legacy APIs backward compatible
-
 ## Technical Skills
 
 | Area | Technologies |
