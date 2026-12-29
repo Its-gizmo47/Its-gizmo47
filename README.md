@@ -59,7 +59,7 @@ Backend engineer with 3+ years of development experience, including 2.5+ years i
 | **Integration & Jobs** | Webhooks, OpenAPI, scheduled jobs, background queues |
 | **Testing & Tooling** | PHPUnit, Git, Docker, AWS (fundamentals), Postman, Sentry, Jira |
 | **Frontend & Mobile** | React, Next.js, TypeScript, Flutter |
-| **AI-Assisted Development** | Claude Code |
+| **AI-Assisted Development** | Claude Code, Codex |
 
 ## Education
 
