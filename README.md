@@ -38,15 +38,15 @@ Backend engineer with 3+ years of development experience, including 2.5+ years i
 **Akvon** · May 2024 – Present
 *Team Lead Full Stack Engineer* (Jan 2026 – Present) · *Full Stack Engineer* (May 2024 – Dec 2025)
 
-#### EOSVOLT · EV charging and fleet management SaaS
+#### An EV charging and fleet management SaaS
 - Designed role-based access control and a multi-tenant white-label architecture
 - Built wallet, smart booking, pricing, and invoicing backends for a platform serving 300+ Charge Point Operators
 
-#### CampVine · Camp management and booking CMS, 300+ campsites
+#### A Camp management and booking CMS, 300+ campsites
 - Refactored a core site-management microservice using OOP and SOLID principles
 - Led an Agile team of 3 through sprint planning and code reviews
 
-#### Epic Rider · Ride platform
+#### An Uber-like Ride platform
 - Manage the Node.js, Express, and MongoDB backend and build the Flutter rider and driver apps
 
 ## Technical Skills
